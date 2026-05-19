@@ -1,0 +1,38 @@
+/* Write your CSS here */
+.navbar-container {
+  height: 48px;
+  padding: 36px;
+  background-color: #dcdcdc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.unorder-list {
+  display: flex;
+  gap: 16px;
+}
+li {
+  list-style: none;
+
+  font-weight: 600;
+  cursor: pointer;
+}
+.theme-btn {
+  border: none;
+  background-color: transparent;
+}
+.nav-img {
+  width: 40px;
+  cursor: pointer;
+}
+.dark-nav {
+  background-color: #333333;
+  color: #ffffff;
+}
+.dark-nav ul li .link-component {
+  color: #ffffff;
+}
+.link-component {
+  text-decoration: none;
+  color: #171f46;
+}

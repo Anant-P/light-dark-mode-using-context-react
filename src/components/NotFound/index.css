@@ -1,0 +1,25 @@
+/* Write your CSS here */
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  line-height: 12px;
+}
+.not-found-img {
+  width: 300px;
+}
+
+.not-found-light-color {
+  background-color: #ffffff;
+  color: #333333;
+}
+.not-found-dark-color {
+  background-color: #000000;
+  color: #dcdcdc;
+}
+.dark-mode {
+  background-color: #000000;
+  color: #ffffff;
+}

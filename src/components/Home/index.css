@@ -1,0 +1,21 @@
+/* Write your CSS here */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container img {
+  width: 100px;
+}
+
+.dark-color {
+  background-color: #000000;
+  color: #ffffff;
+}
+.light-color {
+  background-color: #ffffff;
+  color: #1e293b;
+}
